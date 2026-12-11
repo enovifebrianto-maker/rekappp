@@ -1,0 +1,5 @@
+# Local SQLite backup (kept on this computer, not committed to Git).
+data/
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
